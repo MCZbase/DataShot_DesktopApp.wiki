@@ -1,23 +1,25 @@
 # Main Menu
 
 * File
-** View History
-** Change User 
-** Exit
+  * View History
+  * Change User 
+  ** Exit
+
 * Edit
-** Copy
-** Paste
+  * Copy
+  * Paste
+
 * **Action**
-** Database One File
-** Preprocess All (administrators only, primarily for early deployment/development).  
-** **Preprocess a Directory**  Create specimen records from image files in one directory.
-** Redo OCR for a Directory
-** Redo OCR for All
-** **Reccheck cases of Whole Image Only** (for one directory)
-** Recheck all cases of whole image only
-** Scan a file for barcodes (checks a file without creating database records).
-** **Cleanup deleted images**  Remove database records of images that have been deleted from the file system (does not remove any related specimen records).  Useful for cleaning up file renaming and when reimaging specimens when the first image was found to be deficient after preprocessing.
-** Load Data
-** List Running Jobs
-** Create Unit Tray labels (You are better off using the Precapture application instead.
+  * Database One File
+  * Preprocess All (administrators only, primarily for early deployment/development).  
+  * **Preprocess a Directory**  Create specimen records from image files in one directory.
+  * Redo OCR for a Directory
+  * Redo OCR for All
+  * **Reccheck cases of Whole Image Only** (for one directory)
+  * Recheck all cases of whole image only
+  * Scan a file for barcodes (checks a file without creating database records).
+  * **Cleanup deleted images**  Remove database records of images that have been deleted from the file system (does not remove any related specimen records).  Useful for cleaning up file renaming and when reimaging specimens when the first image was found to be deficient after preprocessing.
+  * Load Data
+  * List Running Jobs
+  * Create Unit Tray labels (You are better off using the Precapture application instead.
 
