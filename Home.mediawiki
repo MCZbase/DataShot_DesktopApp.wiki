@@ -6,7 +6,7 @@ For developer documentation see the main README file.
 
 Logging in
 
-![Template Editor](https://github.com/MCZbase/DataShot_DesktopApp/raw/master/docs_manual/screenshots/Screenshot_loginDialog.png)
+[[File:https://github.com/MCZbase/DataShot_DesktopApp/raw/master/docs_manual/screenshots/Screenshot_loginDialog.png||Login Dialog]]
 
 Creating specimen records from batches of images: Preprocessing
 
