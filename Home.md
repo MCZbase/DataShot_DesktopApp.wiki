@@ -14,6 +14,8 @@ From the Main Menu:
 
 See: [[Transcribing Data]]
 
+See: [[Workflow States]]
+
 ## Editors/Chief Editors
 
 Preprocess images (Create Image and Specimen records from image files).
