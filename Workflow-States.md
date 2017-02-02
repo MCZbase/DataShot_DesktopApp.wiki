@@ -1,3 +1,5 @@
+Records in DataShot are expected to move through a series of steps as information is added and they are prepared for ingestion into the database of record.  These steps are noted as workflow states in the desktop and web applications.
+
 # Normal
 
 **Taxon Entered -> Text Entered -> Specialist Reviewed -> Moved to MCZbase**
