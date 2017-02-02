@@ -18,7 +18,11 @@ Quality Control
 
 Manage Users
 
-Main Menu
+[[Main Menu]]
+
+## Setup and configuration 
+
+[[Develop Templates|Templates]]
 
 ## Development and Setup
 For Developer Documentation, see the main README file https://github.com/MCZbase/DataShot_DesktopApp/blob/master/README.md 
