@@ -1,3 +1,25 @@
 # DataShot User Documentation
 
+## General
+
+Login 
+
+![Login Dialog](https://github.com/MCZbase/DataShot_DesktopApp/blob/master/docs_manual/screenshots/Screenshot_loginDialog.png?raw=true)
+
+Search for records to work on.
+
+Transcribe Data 
+
+## Editors/Chief Editors
+
+Preprocess images (Create Image and Specimen records from image files).
+
+Quality Control
+
+Manage Users
+
+Main Menu
+
+## Development and Setup
 For Developer Documentation, see the main README file https://github.com/MCZbase/DataShot_DesktopApp/blob/master/README.md 
+
