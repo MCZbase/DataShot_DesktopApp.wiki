@@ -10,6 +10,7 @@
   * Paste
 
 * **Action**
+![The Action menu.](https://github.com/MCZbase/DataShot_DesktopApp/blob/master/docs_manual/screenshots/Screenshot_action_dialog.png?raw=true)
   * Database One File
   * Preprocess All (administrators only, primarily for early deployment/development).  
   * **Preprocess a Directory**  Create specimen records from image files in one directory.
