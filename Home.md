@@ -33,7 +33,9 @@ From The main menu:
 
 Fix Problems
 
+Many of the Items on the Action Menu are intended to help resolve problems.
 
+![The Action menu.](https://github.com/MCZbase/DataShot_DesktopApp/blob/master/docs_manual/screenshots/Screenshot_action_dialog.png?raw=true)
 
 Manage Users
 
