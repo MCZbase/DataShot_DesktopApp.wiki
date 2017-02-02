@@ -3,7 +3,7 @@
 * File
   * View History
   * Change User 
-  ** Exit
+  * Exit
 
 * Edit
   * Copy
