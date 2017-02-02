@@ -22,5 +22,5 @@
   * Load Data
   * List Running Jobs
 ![List of three running jobs in the ListRunningJobs dialog.](https://github.com/MCZbase/DataShot_DesktopApp/raw/master/docs_manual/screenshots/Screenshot_listRunningJobs.png)
-  * Create Unit Tray labels (You are better off using the Precapture application instead.
+  * Create Unit Tray labels (You are better off using the [Precapture](https://github.com/MCZbase/PreCapture) application instead).
 
