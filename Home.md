@@ -12,7 +12,7 @@ From the Main Menu:
 * **Data**
   * **Search** 
 
-[[Transcribing Data]]
+See: [[Transcribing Data]]
 
 ## Editors/Chief Editors
 
