@@ -24,3 +24,19 @@
 ![List of three running jobs in the ListRunningJobs dialog.](https://github.com/MCZbase/DataShot_DesktopApp/raw/master/docs_manual/screenshots/Screenshot_listRunningJobs.png)
   * Create Unit Tray labels (You are better off using the [Precapture](https://github.com/MCZbase/PreCapture) application instead).
 
+* Data
+  * **Search** The main entry point for data transcription - search for images to work on.
+  * VerbatimTranscription());
+  * VerbatimClassification());
+  * Browse Images (Administrator only) Only intended for use on development setups with small numbers of images.
+  * Browse Specimens (Administrator only) Only intended for use on development setups with small numbers of records.
+* Quality Control
+  * ValidateImageNoDB
+  * QCBarcodes
+  * ReconcileFiles
+* Configuration
+  * Edit Templates
+  * Preferences
+  * Users
+  * Change My Password
+* Help
