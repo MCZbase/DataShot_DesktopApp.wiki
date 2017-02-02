@@ -6,9 +6,13 @@ Login
 
 ![Login Dialog](https://github.com/MCZbase/DataShot_DesktopApp/blob/master/docs_manual/screenshots/Screenshot_loginDialog.png?raw=true)
 
-Search for records to work on.
+### Search for records to work on. and transcribe data.
 
-Transcribe Data 
+From the Main Menu: 
+* **Data**
+  * **Search** 
+
+[[Transcribe Data]]
 
 ## Editors/Chief Editors
 
