@@ -6,9 +6,7 @@ Records in DataShot are expected to move through a series of steps as informatio
 
 The normal workflow progression is: 
 
-Unit tray labels are created (using the PreCaptureApp), the specimen and labels are imaged on a jig/carrier (corresponding to a template, with a catalog number barcode added to the specimen during imaging, and the unit tray label (with a machine readable current identification) included in the image), then the images are pre-processed with the DataShot desktop application (Main Menu/Action/Preprocess a Directory). This puts the specimens into: 
-
-State **Taxon Entered** (an image record and a specimen record which includes the catalog number and the current identification.
+Unit tray labels are created (using the PreCaptureApp), the specimen and labels are imaged on a jig/carrier (corresponding to a template, with a catalog number barcode added to the specimen during imaging, and the unit tray label (with a machine readable current identification) included in the image), then the images are pre-processed with the DataShot desktop application (Main Menu/Action/Preprocess a Directory). This puts the specimens into state **Taxon Entered** (an image record and a specimen record which includes the catalog number and the current identification.
 
 Data are transcribed manually in either the DataShot desktop application or the DataShot web application, and placed into state **Text Entered**.
 
