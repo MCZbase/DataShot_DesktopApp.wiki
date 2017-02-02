@@ -24,6 +24,17 @@ From the Main Menu:
 
 Quality Control
 
+From The main menu: 
+
+* **Quality Control**
+  * **Reconcile Image Files With Database**  Check that each image file under the image base has one and only one database record.  Produces a report listing files that conform to the expected filenaming pattern which are not present in the database and image records in the database that were not found on the expected location on the (mounted) filesystem.
+
+![Report on file reconciliation.](https://github.com/MCZbase/DataShot_DesktopApp/blob/master/docs_manual/screenshots/Screenshot_ReconcileImageFilesReport.png?raw=true)
+
+Fix Problems
+
+
+
 Manage Users
 
 [[Main Menu]]
