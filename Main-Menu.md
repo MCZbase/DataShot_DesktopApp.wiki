@@ -21,5 +21,6 @@
   * **Cleanup deleted images**  Remove database records of images that have been deleted from the file system (does not remove any related specimen records).  Useful for cleaning up file renaming and when reimaging specimens when the first image was found to be deficient after preprocessing.
   * Load Data
   * List Running Jobs
+![List of three running jobs in the ListRunningJobs dialog.](https://github.com/MCZbase/DataShot_DesktopApp/raw/master/docs_manual/screenshots/Screenshot_listRunningJobs.png)
   * Create Unit Tray labels (You are better off using the Precapture application instead.
 
