@@ -14,6 +14,10 @@ Transcribe Data
 
 Preprocess images (Create Image and Specimen records from image files).
 
+From the Main Menu: 
+* **Action**
+  * **Preprocess a Directory** 
+
 Quality Control
 
 Manage Users
