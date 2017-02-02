@@ -1,5 +1,7 @@
 # Main Menu
 
+Entries in the DataShot desktop application main menu.  Entries in bold are those most likely to be used in day to day operations.
+
 * File
   * View History
   * Change User 
