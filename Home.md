@@ -2,7 +2,7 @@
 
 Desktop Application: [[Tasks By Role]]
 
-Web Application: 
+Web Application: (User Documentation)[https://github.com/MCZbase/datashot_web/wiki/Home]
 
 ## Setup and configuration 
 
