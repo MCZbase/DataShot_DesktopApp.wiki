@@ -32,7 +32,7 @@ Selecting this option will bring up a confirm dialog:
 
 ![Confirm delete collector dialog](https://github.com/MCZbase/DataShot_DesktopApp/blob/master/docs_manual/screenshots/Screenshot_delete_collector_dialog.png?raw=true)
 
-Similar popup menus allow you to delete number rows and entries in the determination history (the **Dets.** dialog).  If you leave a collector row blank, or both the number and number type in a numbers row, the blank row will be deleted when you press **Save**.
+Similar popup menus allow you to delete number rows, preparations rows, and entries in the determination history (the **Dets.** dialog).  If you leave a collector row blank, or both the number and number type in a numbers row, the blank row will be deleted when you press **Save**.
 The **Unit Tray Labels** tab will show you the labels that were found loose in the unit tray with the specimen.  These typically contain identifications.  Enter these determinations using the **Dets.** button.
 
 If you have questions about your transcription, you can enter them into the Questions field.
