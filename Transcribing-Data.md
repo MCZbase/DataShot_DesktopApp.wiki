@@ -24,6 +24,15 @@ There are a set of tabs above the image.  **Specimen** will show you the specime
 
 The **Pin Labels** tab will show you the labels that were on the pin of the specimen.  If imaging personnel were not carefully trained in the templates, and there were many labels present, some pin labels may lay outside of the expected area and you may need to look at the whole image to see them.  The pin labels will usually have locality, date collected, and collector name information.  Other pin labels may have identifications, including species numbers (use the **+** button under numbers to add numbers found on the labels).  Use the **Dets.** button to add identifications found on pin labels (usually as Verbatim Name).  Other pin labels may have the collection the specimen came from.  
 
+If you click the **+** button to add a collector too many times and you need to delete a collector, you can right click on the collector row (so that the row is highlighted, you may need to click on the table header then on the row if clicking on the row is opening the filtering picklist for you instead).  This will bring up a popup menu with one option "Delete Row":
+
+![Delete row popup menu](https://github.com/MCZbase/DataShot_DesktopApp/blob/master/docs_manual/screenshots/Screenshot_delete_collector_popupmenu.png?raw=true)
+
+Selecting this option will bring up a confirm dialog:
+
+![Confirm delete collector dialog](https://github.com/MCZbase/DataShot_DesktopApp/blob/master/docs_manual/screenshots/Screenshot_delete_collector_dialog.png?raw=true)
+
+Similar popup menus allow you to delete number rows and entries in the determination history (the **Dets.** dialog).  If you leave a collector row blank, or both the number and number type in a numbers row, the blank row will be deleted when you press **Save**.
 The **Unit Tray Labels** tab will show you the labels that were found loose in the unit tray with the specimen.  These typically contain identifications.  Enter these determinations using the **Dets.** button.
 
 If you have questions about your transcription, you can enter them into the Questions field.
