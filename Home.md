@@ -10,6 +10,8 @@ A key concept to understand is how specimen records move through [[Workflow Stat
 
 ![Overview diagram of DataShot system](https://github.com/MCZbase/DataShot_DesktopApp/blob/master/docs_manual/DataShotSystemOverview.png?raw=true)
 
+In the overview diagram above, blue boxes represent steps in the overall Object to Image to Data workflow and mauve boxes software that supports overlying steps in the process.
+
 ## Setup and configuration 
 
 [[Develop Templates|Templates]]
