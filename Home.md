@@ -4,6 +4,8 @@ Desktop Application: [[Tasks By Role]]
 
 Web Application: [User Documentation](https://github.com/MCZbase/datashot_web/wiki/Home)
 
+A key concept to understand is how specimen records move through [[Workflow States]] as data are transcribed with the DataShot applications prior to ingest of records into the database of record (MCZbase).
+
 ## Setup and configuration 
 
 [[Develop Templates|Templates]]
