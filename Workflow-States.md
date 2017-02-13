@@ -10,6 +10,10 @@ Unit tray labels are created (using the PreCaptureApp), the specimen and labels 
 
 Data are transcribed manually in either the DataShot desktop application or the DataShot web application, and placed into state **Text Entered**.
 
+In the web application, records are placed into a new state by the user clicking a button to reflect the new state into which the specimen record is to be saved.  (In the desktop application, this is done by selecting the new state from a pick list and pressing a save button.)  Only the current state of the record and the states for which the user's role allows them access to are available.
+
+![Top save/navigate buttons](https://github.com/MCZbase/datashot_web/blob/master/docs_manual/screenshots/screenshot_specimen_edit_statebuttons_dataentry.png?raw=true)
+
 A user with Editor or Chief Editor privileges reviews the record (Search for material in state Text Entered), and places it into state **Specialist Reviewed**. 
 
 A process running in a scheduled job in MCZbase copies the record into a bulkloader in MCZbase and marks it as **Moved to MCZbase** (generalization: Ingested into Database of Record).  Additional flags in the record in DataShot mark whether it has successfully been ingested from the bulkloader into MCZbase, whether media records have been created in MCZbase, and whether the determination history has been ingested into MCZbase. Once a record has gone into the state **Moved to MCZbase**, it is no longer editable through the DataShot desktop application or web application.
