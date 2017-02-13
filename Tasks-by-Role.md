@@ -39,7 +39,7 @@ Many of the Items on the Action Menu are intended to help resolve problems.
 
 #### Available only in the web application:
 
-With the web application, you can edit collector names in bulk: [Make collector names consistent](https://github.com/MCZbase/datashot_web/wiki/Tasks-By-Role#make-collector-names-consistent)
+With the web application, you can edit collector names in bulk: [Web application: Make collector names consistent](https://github.com/MCZbase/datashot_web/wiki/Tasks-By-Role#make-collector-names-consistent)
 
 You can also find individual images, change their templates, delete image records that have been deleted from the file system, and remove entire problematic batches.  [Web application: resolving problems with images](https://github.com/MCZbase/datashot_web/wiki/Tasks-By-Role#problems-with-images)
 
